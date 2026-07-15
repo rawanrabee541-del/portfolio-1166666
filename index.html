@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتب العدالة للمحاماة والاستشارات القانونية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- الهيدر -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-balance-scale logo-icon"></i>
+                <h1>مكتب <span>العدالة</span> للمحاماة</h1>
+            </div>
+
+            <nav id="nav-menu">
+                <a href="#home">الرئيسية</a>
+                <a href="#services">خدماتنا</a>
+                <a href="#calculator">حاسبة الأتعاب</a>
+                <a href="#faq">الأسئلة الشائعة</a>
+                <a href="#contact">تواصل معنا</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-btn"><i class="fas fa-moon"></i></button>
+                <button id="menu-toggle" class="menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- القسم الرئيسي Hero -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>نحمي حقوقك <span>بكل قوة وخبرة</span></h2>
+                <p>أكثر من 20 عاماً من الخبرة في القضاء المصري. نضمن لك دفاعاً قوياً وتمثيلاً قانونياً يليق بك.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">احجز استشارة مجانية</a>
+                    <a href="tel:+201000000000" class="btn-secondary"><i class="fas fa-phone"></i> اتصل الآن</a>
+                </div>
+                <div class="hero-stats">
+                    <div><strong>+500</strong><span>قضية ناجحة</span></div>
+                    <div><strong>20</strong><span>سنة خبرة</span></div>
+                    <div><strong>98%</strong><span>نسبة رضا العملاء</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الخدمات -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">تخصصاتنا القانونية</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-gavel"></i>
+                    <h3>القضايا الجنائية</h3>
+                    <p>دفاع قوي في جميع أنواع القضايا الجنائية مع الحفاظ على سرية تامة</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>القضايا المدنية والتجارية</h3>
+                    <p>صياغة عقود، نزاعات تجارية، تحصيل ديون، وتعويضات</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-scale-balanced"></i>
+                    <h3>قضايا الأسرة</h3>
+                    <p>طلاق، خلع، نفقة، حضانة، وميراث بحساسية وخصوصية تامة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- حاسبة الأتعاب -->
+    <section id="calculator" class="calculator">
+        <div class="container">
+            <h2 class="section-title">احسب أتعابك التقديرية</h2>
+            <div class="calc-box">
+                <select id="caseType">
+                    <option value="">اختر نوع القضية</option>
+                    <option value="مدني">مدني</option>
+                    <option value="جنائي">جنائي</option>
+                    <option value="أسرة">أحوال شخصية</option>
+                    <option value="شركات">شركات</option>
+                    <option value="عقاري">عقاري</option>
+                </select>
+                <button id="calcBtn" class="btn-primary">احسب الآن</button>
+                <div id="calcResult" class="result" style="display:none;"></div>
+                <small>* هذا تقدير مبدئي فقط. الأتعاب النهائية تحدد بعد دراسة القضية</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- الأسئلة الشائعة -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="section-title">أسئلة شائعة</h2>
+            <div class="accordion">
+                <button class="accordion-title">ما هي تكلفة الاستشارة الأولى؟<span>+</span></button>
+                <div class="accordion-content"><p>الاستشارة الأولى مجانية لمدة 30 دقيقة لتقييم موقفك القانوني.</p></div>
+            </div>
+            <div class="accordion">
+                <button class="accordion-title">هل تعملون في جميع أنواع القضايا؟<span>+</span></button>
+                <div class="accordion-content"><p>نعم، نتخصص في القضايا المدنية، الجنائية، الأحوال الشخصية، التجارية والعقارية.</p></div>
+            </div>
+            <div class="accordion">
+                <button class="accordion-title">كم تستغرق القضية في المتوسط؟<span>+</span></button>
+                <div class="accordion-content"><p>المدة تختلف حسب نوع وتعقيد القضية. نوضح لك الجدول الزمني المتوقع في أول استشارة.</p></div>
+            </div>
+            <div class="accordion">
+                <button class="accordion-title">هل يمكن الدفع بالتقسيط؟<span>+</span></button>
+                <div class="accordion-content"><p>نعم، نوفر خطط دفع مرنة تناسب ظروف كل عميل بعد الاتفاق.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تواصل معنا -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">تواصل معنا</h2>
+            <div class="contact-grid">
+                <form id="contactForm" class="contact-form">
+                    <input type="text" id="name" placeholder="الاسم بالكامل" required>
+                    <input type="tel" id="phone" placeholder="رقم الموبايل" required>
+                    <textarea id="message" placeholder="اكتب استفسارك هنا..." rows="4" required></textarea>
+                    <button type="submit" class="btn-primary">إرسال على واتساب</button>
+                </form>
+                <div class="contact-info">
+                    <div><i class="fas fa-phone"></i> <span>01000000000</span></div>
+                    <div><i class="fas fa-map-marker-alt"></i> <span>أجا، الدقهلية، مصر</span></div>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d54695.266018459!2d31.3!3d30.9!2m3!1f0!2f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f7a0c7c7c7c7%3A0x7c7c!2sAga%2C%20Dakahlia%20Governorate!5e0!3m2!1sen!2seg!4v1234567890"
+                        loading="lazy" title="موقع المكتب"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- زر واتساب عائم -->
+    <a href="https://wa.me/201000000000" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <p>© 2026 مكتب العدالة للمحاماة. جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
